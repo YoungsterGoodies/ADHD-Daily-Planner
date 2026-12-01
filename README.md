@@ -17,6 +17,7 @@ Free to use and adapt for personal planning. Part of the YoungsterGoodies free r
 - Evening reset checklist
 - Weekly goal tracker
 - Time management guide
+- Project planning template
 - Simple planning guide
 - Notion dashboard guide
 - Flexible daily planning
@@ -32,6 +33,7 @@ Free to use and adapt for personal planning. Part of the YoungsterGoodies free r
 - `evening-reset-checklist.md` — the evening reset checklist: 10-minute reset, tick done, move unfinished, tomorrow's top 3, one win of the day
 - `weekly-goal-tracker.md` — the weekly goal tracker: week focus, 3 goals with first step, one small step per day, weekly review
 - `time-management-guide.md` — the time management guide: 25-minute work blocks, one small first step, time blocks for the day, when the plan breaks
+- `project-planning-template.md` — the project planning template: project goal, break it into steps, first step, milestones, weekly check-in
 - `planning-guide.md` — the planning guide: how to use the daily, weekly and habit files together
 - `notion-dashboard-guide.md` — the Notion dashboard guide: build a one-page Today dashboard in Notion, with Benefits and FAQs
 - `README.md` — this file: how to use the checklists
@@ -47,6 +49,7 @@ Start with `planning-guide.md` — it explains the whole system in 5 steps.
 - **Every evening:** open `evening-reset-checklist.md` and do the 10-minute reset before the day ends.
 - **Every Sunday:** open `weekly-goal-tracker.md` to set the week's 3 goals and give each one a small step per day.
 - **Every day:** open `time-management-guide.md` to plan the day in 25-minute work blocks with breaks in between.
+- **At the start of a project:** open `project-planning-template.md` to break the project into steps and set the first milestone.
 - **Every day:** open `daily-task-management.md` to list all tasks, pick the top 3, and give each one a first step and a time block.
 - **In Notion:** open `notion-dashboard-guide.md` to build a one-page Today dashboard with the same system.
 
